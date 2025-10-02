@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+
+        margin: 0;
+        padding: 0;
+        background-color:#1B52A2 ;
+        color: white;
+        font-family: sans-serif;
+    }
+    body{
+        width: 80%;
+        height: 100vh;
+        margin: 0 auto;
+    }
+   
+    .head{
+        height:100px ;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    #head-logo{
+        width: 40px;
+        height: 40px;
+
+    }
+    .links .btn{
+        text-decoration: none;
+        margin-right: 25px;
+        font-size: small;
+        transition: border-bottom 0.3s;
+    }
+     .links .active{
+        background-color:#EC1D39 ;
+        padding: 8px;
+        border-radius: 5px;
+    }
+    .links .btn:hover{
+        border-bottom:solid 4px#EC1D39 ;    
+        border-radius: 3px;
+    }
+    /*content 2 style*/
+    .content{
+        width: 100%; 
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .content-description{
+        width: 50%;
+    }
+    .content-description h1{
+        text-transform: uppercase;
+        font-weight: bold;
+        padding-bottom: 20px;
+    }
+    .content-description >p{
+        line-height: 1.5;
+        font-size: small;
+        padding-bottom: 20px;
+    }
+    .content-description>button{
+        background-color: white;
+        color: black;
+        padding: 7px;
+        border-radius: 12px;
+        border: none;
+    }
+    .content-image{
+        width: 50%;
+        display: flex;
+        justify-content: center;
+        
+    }
+    .content-image>img{
+        width: 45%;
+    }
+    /*footer style*/
+    .footer{
+        width: 100%;
+        height: 10%;
+        display: flex;
+        justify-content: center;
+    }
+    .footer>img{
+        height: 100%;
+    }
+    /* ------------------ Responsive ------------------ */
+
+/* Tablet (768px and below) */
+@media (max-width: 768px) {
+    body {
+        width: 95%;
+    }
+
+    .head {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+        gap: 10px;
+    }
+
+    .links .btn {
+        margin-right: 15px;
+        font-size: 14px;
+    }
+
+    .content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content-description, 
+    .content-image {
+        width: 100%;
+    }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+    body {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .links .btn {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .content-description h1 {
+        font-size: 20px;
+    }
+
+    .content-description > p {
+        font-size: 14px;
+    }
+
+    .content-description > button {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+
+    .content-image > img {
+        max-width: 220px;
+    }
+}
+</style>
+<body>
+    <div class="main-header">
+        <div class="head">
+            <img src="pepsi_logo.png" id="head-logo" alt="">
+            <div class="links">
+                <a href="#" class="btn active">Home</a>
+                <a href="#" class="btn">Products</a>
+                <a href="#" class="btn">What's New</a>
+                <a href="#" class="btn">Newsletter</a>
+                <a href="#" class="btn">Contact</a>
+            </div>
+        </div>
+    </div>
+    <div class="content">
+        <div class="content-description">
+            <h1>that's what i like</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cumque sapiente iure consequatur corrupti culpa, porro molestiae aspernatur tempore delectus, repellat nobis minus laboriosam quasi eum! Totam, laboriosam? Maxime, ab pariatur.</p>
+            <button>VIEW ALL PRODUCTS</button>
+        </div>
+        <div class="content-image">
+            <img src="pepsi_can.png" alt="">
+        </div>
+    </div>
+    <div class="footer">
+        <img src="three_pepsi.png" alt="">
+    </div>
+</body>
+</html>
